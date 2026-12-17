@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch;
+    cout << "Введите символ (латинская буква): ";
+    cin >> ch;
+
+    if (ch == 'A' || ch == 'B' || ch == 'C') {
+        cout << "Да, это буква A, B или C" << endl;
+    } else {
+        cout << "Нет, это не буква A, B или C" << endl;
+    }
+
+    return 0;
+}
