@@ -1,0 +1,19 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string exhibit;
+    string hall;
+
+    cout << "Введите название экспоната: ";
+    getline(cin, exhibit);
+
+    cout << "Введите номер зала: ";
+    getline(cin, hall);
+
+    string result = exhibit + " / " + hall;
+    cout << "Результат: " << result << endl;
+
+    return 0;
+}
